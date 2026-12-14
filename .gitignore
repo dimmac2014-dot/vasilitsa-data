@@ -1,0 +1,27 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm settings
+.idea/
+
+# Credentials (never commit)
+.netrc
+_netrc
+.dodsrc
+.env
+
+# Raw and intermediate satellite data
+data/raw/
+data/modis/
+*.h5
+*.hdf
+*.h5.xml
+
+# Large intermediate output (remove this line if you want to publish it)
+data/modis_vasilitsa_pixels.parquet
+
+# Power BI file (uncomment to keep it out of the repository)
+# *.pbix
