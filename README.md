@@ -1,5 +1,7 @@
 # 25 Winters from Above: Snow Cover at Vasilitsa Ski Resort (2000–2025)
 
+![Weekly snow cover: 2000–2013 vs 2013–2025](images/weekly_curve.jpg)
+
 Daily satellite analysis of snow cover around the slopes of Vasilitsa ski resort (Pindus mountains, Grevena, Greece), using NASA MODIS/Terra data.
 Built with Python (data download and processing) and Power BI (report).
 
